@@ -30,8 +30,8 @@ The weights are hosted on [Hugging Face](https://huggingface.co/MIC-DKFZ/nnInter
 
 | Model | Description |
 |-------|-------------|
-| [`nnInteractive_v2.1`](https://huggingface.co/MIC-DKFZ/nnInteractive/tree/main/nnInteractive_v2.1) (default) | Recommended for annotation work. Same as v2.0, but trained with twice the batch size and on all available data, including some of the paper's test datasets. |
-| [`nnInteractive_v2.0`](https://huggingface.co/MIC-DKFZ/nnInteractive/tree/main/nnInteractive_v2.0) | The model evaluated in the paper. Use this one for benchmarks and comparisons. |
+| [`nnInteractive_v2.0`](https://huggingface.co/MIC-DKFZ/nnInteractive/tree/main/nnInteractive_v2.0) (default) | Recommended for annotation work and for benchmarks. This is the model evaluated in the paper. |
+| [`nnInteractive_v2.1`](https://huggingface.co/MIC-DKFZ/nnInteractive/tree/main/nnInteractive_v2.1) | Same as v2.0, but trained with twice the batch size and on all available data, including some of the paper's test datasets. For benchmarks and comparisons, use v2.0. |
 | [`nnInteractive_v1.0`](https://huggingface.co/MIC-DKFZ/nnInteractive/tree/main/nnInteractive_v1.0) | The original model from the [2025 preprint](https://arxiv.org/abs/2503.08373v1). |
 
 In Remote mode, the server determines which model is used.
